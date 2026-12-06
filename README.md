@@ -133,8 +133,8 @@ Top-3:
 
 The detected objects (halo, lily, angel, etc.) are drawn as bounding boxes on the original image on the
 left. If subject confidence is low, the model answers `No iconographic subject identified`.
+<img width="900" height="1620" alt="ex1_combined" src="https://github.com/user-attachments/assets/ce1c717d-be59-4fee-8111-44037cb3cde4" />
 
-<img width="900" height="2018" alt="ex1_combined" src="https://github.com/user-attachments/assets/b017bc9e-8656-4622-985f-b5e153437699" />
 
 ---
 
