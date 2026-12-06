@@ -8,7 +8,7 @@ directly from a dictionary that has been manually verified in advance.
 
 ## Quick start (Colab)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cac66/CV_iconography_model/blob/main/demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cac66/CV_artinsight_2026/blob/main/demo.ipynb)
 
   - 1–3: clone the repo (code + weights, Git LFS) + install libraries + load the pipeline.
   - 4: upload an image to see the bbox + style/subject top-3/object descriptions right in the cell output.
@@ -20,8 +20,8 @@ directly from a dictionary that has been manually verified in advance.
 ## Install & run manually (without `demo.ipynb`, from a terminal)
 
 ```bash
-git clone https://github.com/cac66/CV_iconography_model.git
-cd CV_iconography_model
+git clone https://github.com/cac66/CV_artinsight_2026.git
+cd CV_artinsight_2026
 git lfs install && git lfs pull      # actually download the model weights (.pt/.pth)
 pip install -r requirements.txt
 
@@ -45,7 +45,7 @@ To run the web demo locally instead: `pip install gradio` then `python app.py` (
 ### Evaluation data (`eval_data.zip` — downloaded separately from the repo's Release)
 
 ```bash
-curl -s https://api.github.com/repos/cac66/CV_iconography_model/releases/latest \
+curl -s https://api.github.com/repos/cac66/CV_artinsight_2026/releases/latest \
   | grep "browser_download_url.*eval_data.zip" | cut -d '"' -f 4 \
   | xargs -n 1 wget -O eval_data.zip
 unzip eval_data.zip -d eval_data
